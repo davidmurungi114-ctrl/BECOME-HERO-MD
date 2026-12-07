@@ -1,0 +1,25 @@
+{
+  "name": "become-hero-md",
+  "version": "1.0.0",
+  "description": "BECOME HERO MD — Powerful WhatsApp Bot by COOLGUY TECH ⚡",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["whatsapp", "bot", "md", "baileys"],
+  "author": "COOLGUY TECH ⚡",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "@hapi/boom": "^10.0.1",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "telegraf": "^4.16.3",
+    "wa-sticker-formatter": "^4.4.4",
+    "axios": "^1.7.7",
+    "node-cache": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
